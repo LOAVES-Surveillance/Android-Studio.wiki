@@ -28,4 +28,4 @@ Click ‘Create’.
 
 Connect your android device to your PC.  In settings, tap developer options until developer options is enabled.  Then inside the developer options menu, enable USB debugging.
 
-Click run on android studio and specify the android device. This will allow you to install the android application on your phone.
+Click run on android studio and specify the android device. This will allow you to install the android application.

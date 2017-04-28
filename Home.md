@@ -1,4 +1,4 @@
-# Welcome to the Loaves Surveillance Android app.  
+# Welcome to the Loaves Surveillance Android application.  
 
 ## Enabling Google Drive API for Android
 

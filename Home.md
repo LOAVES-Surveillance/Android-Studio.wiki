@@ -1,6 +1,6 @@
-###Welcome to the Loaves Surveillance Android app.  
+### Welcome to the Loaves Surveillance Android app.  
 
-##Enabling Google Drive API for Android
+## Enabling Google Drive API for Android
 
 You first need to let Google Drive know that you will be letting your Android application edit files. Drive API requires OAuth2.0 for authentication.
 
